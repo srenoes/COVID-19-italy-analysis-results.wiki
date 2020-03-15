@@ -22,4 +22,9 @@ i want to also express my deap regret for the people in italy and also that I ap
 They are maybe 1 or 2 weeks ahead of us so it is always good to look at their data and derive the right conclusions
 
 
-One word of warning this model does not include any movement of people and thus it might look so it is overafter some time, but actually, or hopefully, not all people will get infected before the epidemy breaks down. And that means there might be still infected people coming to your region/town and trigger a second or third or fourth wave of infections   
+One word of warning:
+this model does not include any movement of people and thus it might look so it is overafter some time, but actually, or hopefully, not all people will get infected before the epidemy breaks down locally. 
+
+And that means there might be still infected people coming to your region/town and trigger a second or third or fourth wave of infections.
+
+i personally believe that local data is the most important resource for predictions so thumbs up to italian officials sharing this data!!   
