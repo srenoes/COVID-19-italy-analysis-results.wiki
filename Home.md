@@ -12,7 +12,7 @@ https://mathworld.wolfram.com/Kermack-McKendrickModel.html
 
 and I want to share some of the results, since it seems to be possible to make some (however I dont know how) reliable results. Look at the results and decide yourself. For some provinces the fitting was not succesful (huge confidence bands) but for reasonably many I was able to get results with reasonable parameter estimates and reasonable confidence bands.
 
-The data is interesting, because it seems that in the critical provinces we are reaching soon the (inflection) point where the rate of new infections goes back. Whenever this happens, i think it is easier to fit the comulative data, due to increased rate of recovery (S decreases noticably). Also bigger numbers (tragically) mean better fitting results.   
+The data is interesting, because it seems that in the critical provinces we are reaching soon the (inflection) point where the rate of new infections goes back. Whenever this happens, i think it is easier to fit the cumulative data, due to increased rate of recovery (S decreases noticably). Also bigger numbers (tragically) mean better fitting results.   
 
 
 
